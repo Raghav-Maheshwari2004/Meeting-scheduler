@@ -1,0 +1,12 @@
+
+2 add date lock for past date 
+3 add time lock for past time
+4 add duration lock for past duration
+
+
+done
+1 check for valid UID
+5 Edit Meeting
+6 Delete Meeting
+7 other user shoud accept thwen meeting will be booked (NOtification)
+

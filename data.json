@@ -1,0 +1,96 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "uuid": "rvpf7t0o",
+            "email": "raghav@gmail.com",
+            "password_hash": "$2y$10$oZiM16nI2LAA59darhZZJu0E5heVaqNDvpje06pJlSgKG\/hIO7gYG",
+            "created_at": "2025-09-23T04:56:40Z"
+        },
+        {
+            "id": 2,
+            "uuid": "1rwe22dp",
+            "email": "raghav2@gmail.com",
+            "password_hash": "$2y$10$Tura.cQ9Kw0\/7YxbYeL8A.EAkMtmAL5hpWFiZ0Yu2DNao1hAYVhYC",
+            "created_at": "2025-09-23T04:57:22Z"
+        },
+        {
+            "id": 3,
+            "uuid": "12u5gqlm",
+            "email": "raghav3@gmail.com",
+            "password_hash": "$2y$10$ISJUM148Ozi4O1aHbJOYHOG6C49VZIxZ3.sgQntBvcH6ac7Kb83zq",
+            "created_at": "2025-11-06T04:52:44Z"
+        }
+    ],
+    "meetings": [
+        {
+            "id": 10,
+            "title": "testing",
+            "date": "2025-11-14",
+            "time": "12:15",
+            "duration": 34,
+            "creator_user_id": 2,
+            "participant_uuid": "rvpf7t0o",
+            "participant_user_id": 1,
+            "status": "accepted",
+            "created_at": "2025-11-05T04:43:26Z",
+            "updated_at": "2025-11-06T04:47:54Z"
+        },
+        {
+            "id": 11,
+            "title": "Meeting",
+            "date": "2025-11-14",
+            "time": "12:45",
+            "duration": 56,
+            "creator_user_id": 1,
+            "participant_uuid": "1rwe22dp",
+            "participant_user_id": 2,
+            "status": "accepted",
+            "created_at": "2025-11-05T04:44:09Z",
+            "updated_at": "2025-11-05T04:44:14Z"
+        },
+        {
+            "id": 12,
+            "title": "Guest lecture",
+            "date": "2025-11-22",
+            "time": "19:04",
+            "duration": 120,
+            "creator_user_id": 1,
+            "participant_uuid": "1rwe22dp",
+            "participant_user_id": 2,
+            "status": "accepted",
+            "created_at": "2025-11-05T13:34:37Z",
+            "updated_at": "2025-11-05T13:40:09Z"
+        },
+        {
+            "id": 15,
+            "title": "TEsting 3",
+            "date": "2025-11-19",
+            "time": "13:09",
+            "duration": 56,
+            "creator_user_id": 3,
+            "participant_uuid": "rvpf7t0o",
+            "participant_user_id": 1,
+            "status": "accepted",
+            "created_at": "2025-11-06T06:37:18Z",
+            "updated_at": "2025-11-06T06:37:25Z"
+        },
+        {
+            "id": 16,
+            "title": "Meeting Test",
+            "date": "2025-11-13",
+            "time": "03:32",
+            "duration": 144,
+            "creator_user_id": 3,
+            "participant_uuid": "rvpf7t0o",
+            "participant_user_id": 1,
+            "status": "accepted",
+            "created_at": "2025-11-11T19:00:49Z",
+            "updated_at": "2025-11-11T19:02:07Z"
+        }
+    ],
+    "counters": {
+        "users": 3,
+        "meetings": 16
+    }
+}
